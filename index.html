@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Room Scanner · Object Detection</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%233D6BFF'/><path d='M25 38v-13h13M62 25h13v13M75 62v13H62M38 75H25V62' stroke='white' stroke-width='8' fill='none' stroke-linecap='round'/></svg>">
+</head>
+<body>
+<header id="topbar" hidden>
+  <a class="brand" href="#/dashboard"><span class="logo"></span>Room Scanner</a>
+  <nav id="nav"></nav>
+  <div class="who"><span id="whoami"></span><button id="logout" class="ghost">Sign out</button></div>
+</header>
+<main id="view"></main>
+<div id="toasts" aria-live="polite"></div>
+<dialog id="dlg"></dialog>
+<script src="lib/ort.wasm.min.js"></script>
+<script src="detector.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

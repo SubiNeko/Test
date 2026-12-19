@@ -1,0 +1,6 @@
+{
+  "_note": "Fill these in with the REAL values from your own training/validation runs (values 0-1). Leave null if not available. The Model Performance page shows null as 'not entered'.",
+  "tv":           { "precision": null, "recall": null, "f1": null, "map50": null, "map50_95": null, "epochs": null, "train_images": null, "val_images": null, "test_images": null },
+  "refrigerator": { "precision": null, "recall": null, "f1": null, "map50": null, "map50_95": null, "epochs": null, "train_images": null, "val_images": null, "test_images": null },
+  "router":       { "precision": null, "recall": null, "f1": null, "map50": null, "map50_95": null, "epochs": null, "train_images": null, "val_images": null, "test_images": null }
+}

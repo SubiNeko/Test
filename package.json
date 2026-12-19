@@ -1,0 +1,8 @@
+{
+  "name": "room-scanner-object-detection",
+  "version": "1.0.0",
+  "description": "Object detection website (Smart TV, Refrigerator, Router) with Node.js API, Supabase database, GitHub and Vercel deployment",
+  "private": true,
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}

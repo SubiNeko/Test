@@ -165,7 +165,9 @@ function match(method, path) {
 module.exports = async (req, res) => {
   const send = (status, data) => { res.statusCode = status; res.setHeader("Content-Type", "application/json"); res.setHeader("Cache-Control", "no-store"); res.end(JSON.stringify(data)); };
   try {
-    const url = new URL(req.url, "http://x"), path = url.pathname.replace(/^\/api/, "") || "/";
+    const url = new URL(req.url, "http://x"), rp = url.searchParams.get("__path");
+url.searchParams.delete("__path");
+const path = rp !== null ? "/" + rp : url.pathname.replace(/^\/api/, "") || "/";
     const hit = match(req.method, path);
     if (!hit) return send(404, { error: "Not found." });
     send(200, await hit.fn(req, Object.fromEntries(url.searchParams), hit.params));

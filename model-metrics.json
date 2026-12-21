@@ -1,6 +1,36 @@
 {
-  "_note": "Fill these in with the REAL values from your own training/validation runs (values 0-1). Leave null if not available. The Model Performance page shows null as 'not entered'.",
-  "tv":           { "precision": null, "recall": null, "f1": null, "map50": null, "map50_95": null, "epochs": null, "train_images": null, "val_images": null, "test_images": null },
-  "refrigerator": { "precision": null, "recall": null, "f1": null, "map50": null, "map50_95": null, "epochs": null, "train_images": null, "val_images": null, "test_images": null },
-  "router":       { "precision": null, "recall": null, "f1": null, "map50": null, "map50_95": null, "epochs": null, "train_images": null, "val_images": null, "test_images": null }
+  "_note": "Real values from the Ultralytics validation output of each best.pt (documentation item 18). Decimals 0-1. M1 evaluated on 20 valid images; M2 on 243 test images used as the validation split; M3 on 319 valid images. No separate held-out test set exists for any model.",
+  "tv": {
+    "precision": 0.949,
+    "recall": 0.939,
+    "f1": 0.944,
+    "map50": 0.988,
+    "map50_95": 0.699,
+    "epochs": 42,
+    "train_images": 210,
+    "val_images": 20,
+    "test_images": null
+  },
+  "refrigerator": {
+    "precision": 0.955,
+    "recall": 0.977,
+    "f1": 0.966,
+    "map50": 0.986,
+    "map50_95": 0.879,
+    "epochs": 100,
+    "train_images": 728,
+    "val_images": 243,
+    "test_images": null
+  },
+  "router": {
+    "precision": 0.997,
+    "recall": 0.97,
+    "f1": 0.983,
+    "map50": 0.993,
+    "map50_95": 0.888,
+    "epochs": 100,
+    "train_images": 1809,
+    "val_images": 319,
+    "test_images": null
+  }
 }

@@ -302,7 +302,7 @@ async function renderReports() {
 // ---------- model information ----------
 function renderModels() {
   view.innerHTML = `<h1>Model information</h1><div class="grid g3">${state.models.map((m) => `<div class="card" style="border-top:4px solid ${m.color}"><h2>${esc(m.label)}</h2><p>${esc(m.description)}</p>
-    <table><tr><td class="muted">Class name</td><td><code>${esc(m.className)}</code></td></tr><tr><td class="muted">Class ID</td><td>0</td></tr><tr><td class="muted">Input size</td><td>${m.size}×${m.size}</td></tr><tr><td class="muted">Format</td><td>ONNX (<code>${esc(m.file)}</code>)</td></tr></table></div>`).join("")}</div>
+    <table><tr><td class="muted">Class name</td><td><code>${esc(m.className)}</code></td></tr><tr><td class="muted">Class ID</td><td>0</td></tr><tr><td class="muted">Input size</td><td>${m.size}×${m.size}</td></tr><tr><td class="muted">Format</td><td>ONNX (<code>${esc(m.file)}</code>)</td></tr><tr><td class="muted">Dataset</td><td>${esc(m.dataset || "")}</td></tr><tr><td class="muted">Limitations</td><td>${esc(m.limitations || "")}</td></tr></table></div>`).join("")}</div>
     <div class="card"><h2>How detection works</h2><p>Each model is a single-class YOLO object detector exported to ONNX. Your image is letterboxed to 640×640, normalised and run through the model by ONNX Runtime Web (WebAssembly) in your browser. Candidate boxes below the confidence threshold are dropped and overlapping boxes are merged with non-maximum suppression (IoU 0.45). Only the results (boxes, counts, timings and a small thumbnail) are sent to the server and stored in the database; full images never leave your device.</p></div>`;
 }
 

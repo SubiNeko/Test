@@ -1,0 +1,36 @@
+{
+  "_note": "Official Ultralytics validation (conf 0.001, IoU 0.7, imgsz 640) of the deployed .onnx files, run 2026-12-21. Decimals 0-1. M1: 20 valid images (its 210 train images are Roboflow-augmented copies; 10 test images unused). M2: 243 test images that also served as validation. M3: 319 valid images. No separate held-out test set was evaluated.",
+  "tv": {
+    "precision": 0.943,
+    "recall": 0.95,
+    "f1": 0.947,
+    "map50": 0.973,
+    "map50_95": 0.673,
+    "epochs": 42,
+    "train_images": 210,
+    "val_images": 20,
+    "test_images": 10
+  },
+  "refrigerator": {
+    "precision": 0.966,
+    "recall": 0.971,
+    "f1": 0.968,
+    "map50": 0.986,
+    "map50_95": 0.888,
+    "epochs": 100,
+    "train_images": 728,
+    "val_images": 243,
+    "test_images": null
+  },
+  "router": {
+    "precision": 0.991,
+    "recall": 0.978,
+    "f1": 0.984,
+    "map50": 0.989,
+    "map50_95": 0.746,
+    "epochs": 100,
+    "train_images": 1809,
+    "val_images": 319,
+    "test_images": null
+  }
+}
